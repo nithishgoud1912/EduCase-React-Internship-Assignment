@@ -23,7 +23,7 @@ const Login = () => {
         <div className="relative mb-6">
           <label className="absolute -top-2.5 left-3 bg-white px-1 text-xs text-violet-600 font-medium">Email Address</label>
           <input 
-            type="email" 
+            type="email" autoComplete="email" required
             placeholder="Enter email address" 
             className="w-full border border-gray-300 rounded-md px-4 py-3 text-gray-700 focus:outline-none focus:border-violet-600 placeholder-gray-400" 
           />
@@ -32,7 +32,7 @@ const Login = () => {
         <div className="relative mb-8">
           <label className="absolute -top-2.5 left-3 bg-white px-1 text-xs text-violet-600 font-medium">Password</label>
           <input 
-            type="password" 
+            type="password" autoComplete="current-password" required
             placeholder="Enter password" 
             className="w-full border border-gray-300 rounded-md px-4 py-3 text-gray-700 focus:outline-none focus:border-violet-600 placeholder-gray-400" 
           />

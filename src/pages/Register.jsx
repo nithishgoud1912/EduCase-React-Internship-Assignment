@@ -18,27 +18,27 @@ const Register = () => {
       <form className="flex flex-col flex-1" onSubmit={handleRegister}>
         <div className="relative mb-6">
           <label className="absolute -top-2.5 left-3 bg-white px-1 text-xs text-violet-600 font-medium">Full Name<span className="text-red-500">*</span></label>
-          <input type="text" defaultValue="Marry Doe" required className="w-full border border-gray-300 rounded-md px-4 py-3 text-gray-700 focus:outline-none focus:border-violet-600" />
+          <input type="text" required className="w-full border border-gray-300 rounded-md px-4 py-3 text-gray-700 focus:outline-none focus:border-violet-600" />
         </div>
 
         <div className="relative mb-6">
           <label className="absolute -top-2.5 left-3 bg-white px-1 text-xs text-violet-600 font-medium">Phone number<span className="text-red-500">*</span></label>
-          <input type="tel" defaultValue="Marry Doe" required className="w-full border border-gray-300 rounded-md px-4 py-3 text-gray-700 focus:outline-none focus:border-violet-600" />
+          <input type="tel" required className="w-full border border-gray-300 rounded-md px-4 py-3 text-gray-700 focus:outline-none focus:border-violet-600" />
         </div>
 
         <div className="relative mb-6">
           <label className="absolute -top-2.5 left-3 bg-white px-1 text-xs text-violet-600 font-medium">Email address<span className="text-red-500">*</span></label>
-          <input type="email" defaultValue="Marry Doe" required className="w-full border border-gray-300 rounded-md px-4 py-3 text-gray-700 focus:outline-none focus:border-violet-600" />
+          <input type="email" required className="w-full border border-gray-300 rounded-md px-4 py-3 text-gray-700 focus:outline-none focus:border-violet-600" />
         </div>
 
         <div className="relative mb-6">
           <label className="absolute -top-2.5 left-3 bg-white px-1 text-xs text-violet-600 font-medium">Password<span className="text-red-500">*</span></label>
-          <input type="password" defaultValue="Marry Doe" required className="w-full border border-gray-300 rounded-md px-4 py-3 text-gray-700 focus:outline-none focus:border-violet-600" />
+          <input type="password" autoComplete="new-password" required className="w-full border border-gray-300 rounded-md px-4 py-3 text-gray-700 focus:outline-none focus:border-violet-600" />
         </div>
 
         <div className="relative mb-6">
           <label className="absolute -top-2.5 left-3 bg-white px-1 text-xs text-violet-600 font-medium">Company name</label>
-          <input type="text" defaultValue="Marry Doe" className="w-full border border-gray-300 rounded-md px-4 py-3 text-gray-700 focus:outline-none focus:border-violet-600" />
+          <input type="text" className="w-full border border-gray-300 rounded-md px-4 py-3 text-gray-700 focus:outline-none focus:border-violet-600" />
         </div>
 
         <div className="mb-6">
